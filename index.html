@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshitha Reddy Rachapalli | Tech-Futuristic Portfolio</title>
+  <meta name="description" content="Portfolio of Harshitha Reddy Rachapalli - M.Tech Graduate, Machine Learning Engineer, Android & Web Developer. Featuring interactive project simulators, dynamic neural network background, and skill playground.">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- CSS Styling -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Neural Net Interactive Canvas Background -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Header & Navigation -->
+  <header class="header">
+    <div class="header-container container">
+      <a href="#" class="logo">
+        <span class="logo-accent">&lt;</span>HRR<span class="logo-accent"> /&gt;</span>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="btn-icon" aria-label="Toggle Theme">
+          <i data-lucide="sun" class="sun-icon"></i>
+          <i data-lucide="moon" class="moon-icon"></i>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">Hire Me</a>
+      </div>
+      
+      <button class="mobile-nav-toggle btn-icon" aria-label="Toggle Navigation">
+        <i data-lucide="menu" class="open-icon"></i>
+        <i data-lucide="x" class="close-icon"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section section">
+      <div class="hero-container container">
+        <div class="hero-content">
+          <div class="badge-container">
+            <span class="badge badge-glow">M.Tech Integrated Graduate</span>
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Harshitha Reddy</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            I build <span id="typed-text"></span><span class="typed-cursor">|</span>
+          </h2>
+          <p class="hero-description">
+            Bridging the gap between Machine Learning systems, Edge Computing, and Interactive Applications (Android & Web). Focused on solving real-world challenges through data-driven decisions and robust architectures.
+          </p>
+          <div class="hero-actions">
+            <a href="#lab" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-outline">Let's Connect</a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com/Harshitharachapalli" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+              <i data-lucide="github"></i>
+            </a>
+            <a href="https://linkedin.com/in/rachapalli-harshitha-reddy" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
+              <i data-lucide="linkedin"></i>
+            </a>
+            <a href="mailto:harshithareddyrachapalli58@gmail.com" class="social-link" title="Email">
+              <i data-lucide="mail"></i>
+            </a>
+            <a href="tel:+917569523275" class="social-link" title="Phone">
+              <i data-lucide="phone"></i>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="profile-container">
+            <div class="profile-glow-ring"></div>
+            <div class="profile-frame">
+              <img src="photo.jpeg" alt="Harshitha Reddy Rachapalli" class="profile-image">
+              <div class="profile-overlay-grid"></div>
+              <div class="profile-scan-line"></div>
+            </div>
+          </div>
+          <div class="floating-badge badge-top">
+            <i data-lucide="cpu" class="badge-icon"></i>
+            <div>
+              <div class="badge-num">97%</div>
+              <div class="badge-txt">ML Prediction Accuracy</div>
+            </div>
+          </div>
+          <div class="floating-badge badge-bottom">
+            <i data-lucide="smartphone" class="badge-icon"></i>
+            <div>
+              <div class="badge-num">2+</div>
+              <div class="badge-txt">Deployed Apps</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-down">
+        <a href="#about" aria-label="Scroll Down">
+          <div class="mouse">
+            <div class="wheel"></div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tagline">Who I Am</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="about-grid">
+          <div class="about-info">
+            <h3 class="about-heading">Blending data-science theory with engineering practice</h3>
+            <p>
+              I am an integrated M.Tech candidate at <strong>Vellore Institute of Technology (VIT)</strong>, graduating in 2026. My academic journey has given me a deep theoretical footing, while my internships and projects have pushed me to deploy real systems.
+            </p>
+            <p>
+              Whether it is optimizing a Random Forest classification model to predict soil yield with 97% accuracy, embedding real-time location-tracking triggers into safety apps, or building highly optimized responsive layouts with 80% load-time performance gains, I approach development with performance and user-centered design in mind.
+            </p>
+            <div class="quick-facts">
+              <div class="fact-item">
+                <i data-lucide="map-pin"></i>
+                <div>
+                  <strong>Location</strong>
+                  <span>Chittoor, Andhra Pradesh, India</span>
+                </div>
+              </div>
+              <div class="fact-item">
+                <i data-lucide="graduation-cap"></i>
+                <div>
+                  <strong>Education</strong>
+                  <span>Integrated M.Tech, VIT (CGPA: 8.37)</span>
+                </div>
+              </div>
+              <div class="fact-item">
+                <i data-lucide="mail"></i>
+                <div>
+                  <strong>Direct Email</strong>
+                  <span>harshithareddyrachapalli58@gmail.com</span>
+                </div>
+              </div>
+              <div class="fact-item">
+                <i data-lucide="award"></i>
+                <div>
+                  <strong>Certifications</strong>
+                  <span>Agile Scrum, ML Internships, Wildlife Ecology</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-icon-wrapper">
+                <i data-lucide="brain"></i>
+              </div>
+              <h4 class="stat-title">Machine Learning</h4>
+              <p class="stat-desc">Experienced with OpenCV, SVM, Random Forest, DNNs, and Python-based model pipelines.</p>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon-wrapper">
+                <i data-lucide="smartphone"></i>
+              </div>
+              <h4 class="stat-title">Mobile & IoT</h4>
+              <p class="stat-desc">Android application architecture, Firebase sync, GPS integrations, NodeMCU, and sensor automation.</p>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon-wrapper">
+                <i data-lucide="layout"></i>
+              </div>
+              <h4 class="stat-title">Web Interfaces</h4>
+              <p class="stat-desc">Creating lightning-fast web applications using HTML/CSS, Vanilla JS, and Django backend integration.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tagline">My Professional Journey</span>
+          <h2 class="section-title">Work Experience</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="experience-list">
+          <!-- Job 1: TechCiti -->
+          <div class="experience-item-card glass-card">
+            <div class="exp-card-header">
+              <div class="exp-company-details">
+                <h3 class="exp-role">Machine Learning Intern</h3>
+                <span class="exp-company">TechCiti Technologies Private Limited</span>
+              </div>
+              <span class="exp-date">Sept 2023 - Nov 2023</span>
+            </div>
+            <div class="exp-bullets-container">
+              <ul class="exp-bullets">
+                <li>Improved a RandomForest-based machine learning model achieving a verified 97% accuracy for crop yield and fertilizer prediction.</li>
+                <li>Deployed a Django web application to host and serve the model API, increasing real-time user engagement by 30% and ensuring seamless user interaction.</li>
+                <li>Collaborated within a Scrum framework, conducting model verification reviews and optimizing server data transmission loops.</li>
+              </ul>
+            </div>
+            <div class="exp-skills-utilized">
+              <span class="exp-tech-tag">Random Forest</span>
+              <span class="exp-tech-tag">Django</span>
+              <span class="exp-tech-tag">Python</span>
+              <span class="exp-tech-tag">ML Modeling</span>
+              <span class="exp-tech-tag">REST APIs</span>
+            </div>
+          </div>
+
+          <!-- Job 2: Info Aid Tech -->
+          <div class="experience-item-card glass-card">
+            <div class="exp-card-header">
+              <div class="exp-company-details">
+                <h3 class="exp-role">Web Development Intern</h3>
+                <span class="exp-company">Info Aid Tech</span>
+              </div>
+              <span class="exp-date">Oct 2023 - Nov 2023</span>
+            </div>
+            <div class="exp-bullets-container">
+              <ul class="exp-bullets">
+                <li>Developed a responsive landing page mockup, optimizing layout alignments and asset structures for high visual quality.</li>
+                <li>Conducted 10+ usability tests to identify layout performance bottlenecks and resolve interactive states.</li>
+                <li>Enhanced overall website performance load speed by 80%, receiving a formal Letter of Recommendation for delivering high-quality web solutions.</li>
+              </ul>
+            </div>
+            <div class="exp-skills-utilized">
+              <span class="exp-tech-tag">Web Development</span>
+              <span class="exp-tech-tag">Performance Tuning</span>
+              <span class="exp-tech-tag">Usability Testing</span>
+              <span class="exp-tech-tag">HTML & CSS</span>
+              <span class="exp-tech-tag">Vanilla JS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tagline">My Creations</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">A showcase of systems engineered across machine learning, IoT, mobile applications, and network resource optimization.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Kisan Mitra -->
+          <div class="project-card glass-card">
+            <div class="project-card-header">
+              <div class="project-card-icon"><i data-lucide="droplet"></i></div>
+              <span class="project-card-badge">IoT & Android</span>
+            </div>
+            <h3 class="project-card-title">Kisan Mitra</h3>
+            <h4 class="project-card-subtitle">Intelligent Agriculture Water Management</h4>
+            <p class="project-card-desc">
+              Developed an IoT and AI-based smart irrigation system using NodeMCU, soil moisture, temperature, and humidity sensors to enable real-time monitoring and automated water control.
+            </p>
+            <ul class="project-card-bullets">
+              <li>Implemented intelligent decision-making using Deep Neural Networks (DNN) and Fuzzy Logic for predictive and adaptive irrigation.</li>
+              <li>Created a cloud-integrated mobile/web app for remote monitoring, data analysis, and manual override controls.</li>
+              <li>Enhanced agricultural productivity by automating irrigation scheduling and providing real-time environmental insights.</li>
+            </ul>
+            <div class="project-card-tech">
+              <span>NodeMCU</span>
+              <span>Sensors</span>
+              <span>Fuzzy Logic</span>
+              <span>DNN</span>
+              <span>Android</span>
+              <span>Firebase</span>
+            </div>
+            <div class="project-card-links">
+              <a href="https://github.com/Harshitharachapalli" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>View Code</span>
+                <i data-lucide="github"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 2: Spark Women -->
+          <div class="project-card glass-card">
+            <div class="project-card-header">
+              <div class="project-card-icon"><i data-lucide="shield-alert"></i></div>
+              <span class="project-card-badge">Android Development</span>
+            </div>
+            <h3 class="project-card-title">Spark Women</h3>
+            <h4 class="project-card-subtitle">Advanced Women's Safety SOS Platform</h4>
+            <p class="project-card-desc">
+              Developed a comprehensive women's safety application with instant alert mechanisms, self-defense learning modules, and secure cloud synchronization.
+            </p>
+            <ul class="project-card-bullets">
+              <li>Integrated a one-click SOS button, real-time GPS location tracking, and instant SMS alert notifications for trusted contacts.</li>
+              <li>Developed a secure authentication system with Firebase, ensuring encrypted data storage and cross-device syncing.</li>
+              <li>Featured emergency contact mapping and legal awareness modules for quick assistance and legal guidance.</li>
+            </ul>
+            <div class="project-card-tech">
+              <span>Java</span>
+              <span>Android Studio</span>
+              <span>Firebase</span>
+              <span>GPS API</span>
+              <span>SMS Telemetry</span>
+            </div>
+            <div class="project-card-links">
+              <a href="https://github.com/Harshitharachapalli" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>View Code</span>
+                <i data-lucide="github"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 3: Face Recognition OpenCV -->
+          <div class="project-card glass-card">
+            <div class="project-card-header">
+              <div class="project-card-icon"><i data-lucide="scan-face"></i></div>
+              <span class="project-card-badge">Machine Learning</span>
+            </div>
+            <h3 class="project-card-title">Face Recognition Pipeline</h3>
+            <h4 class="project-card-subtitle">Real-Time Feature PCA-SVM Classifier</h4>
+            <p class="project-card-desc">
+              Engineered a real-time face recognition system utilizing OpenCV's deep learning-based face detection model and optimized classification math.
+            </p>
+            <ul class="project-card-bullets">
+              <li>Leveraged OpenCV's deep learning-based face detection models for accurate face bounding boxes under dynamic lighting.</li>
+              <li>Optimized recognition accuracy and speed using Principal Component Analysis (PCA) for dimensional reduction.</li>
+              <li>Utilized Support Vector Machines (SVM) for precise classification, lowering processing latency.</li>
+            </ul>
+            <div class="project-card-tech">
+              <span>Python</span>
+              <span>OpenCV</span>
+              <span>PCA</span>
+              <span>SVM</span>
+              <span>scikit-learn</span>
+              <span>NumPy</span>
+            </div>
+            <div class="project-card-links">
+              <a href="https://github.com/Harshitharachapalli" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>View Code</span>
+                <i data-lucide="github"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 4: Digital Twin for Edge IoV -->
+          <div class="project-card glass-card">
+            <div class="project-card-header">
+              <div class="project-card-icon"><i data-lucide="car"></i></div>
+              <span class="project-card-badge">Edge Computing & IoV</span>
+            </div>
+            <h3 class="project-card-title">IoV Digital Twin</h3>
+            <h4 class="project-card-subtitle">Network Resource Management Edge Intelligence</h4>
+            <p class="project-card-desc">
+              Developed a Digital Twin-based framework to optimize network resource allocation in Internet-of-Vehicles (IoV) by integrating distributed edge intelligence.
+            </p>
+            <ul class="project-card-bullets">
+              <li>Enabled real-time data synchronization, decentralized decision-making, and efficient network resource utilization.</li>
+              <li>Improved overall system latency and scale through edge computing routing techniques.</li>
+              <li>Optimized edge station workloads using predictive resource scheduling telemetry.</li>
+            </ul>
+            <div class="project-card-tech">
+              <span>Digital Twin</span>
+              <span>Edge Computing</span>
+              <span>IoV Networks</span>
+              <span>MATLAB</span>
+              <span>Simulations</span>
+            </div>
+            <div class="project-card-links">
+              <a href="https://github.com/Harshitharachapalli" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>View Code</span>
+                <i data-lucide="github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tagline">My Arsenal</span>
+          <h2 class="section-title">Technical Skill Playground</h2>
+          <p class="section-subtitle">Filter skills or hover to inspect proficiency. Skills highlighted in glowing colors relate directly to projects.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="skills-playground">
+          <div class="skills-filter-buttons">
+            <button class="filter-btn active" data-filter="all">All Skills</button>
+            <button class="filter-btn" data-filter="lang">Languages</button>
+            <button class="filter-btn" data-filter="tools">Tools & Platforms</button>
+            <button class="filter-btn" data-filter="concepts">Specializations</button>
+            <button class="filter-btn" data-filter="soft">Soft Skills</button>
+          </div>
+
+          <div class="skills-grid" id="skills-container">
+            <!-- Languages -->
+            <div class="skill-card" data-category="lang" data-project-ref="face-rec, kisan-mitra">
+              <div class="skill-icon"><i data-lucide="code-2"></i></div>
+              <h3 class="skill-name">Python</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-card" data-category="lang" data-project-ref="spark-women">
+              <div class="skill-icon"><i data-lucide="code"></i></div>
+              <h3 class="skill-name">Java</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-card" data-category="lang" data-project-ref="web-dev">
+              <div class="skill-icon"><i data-lucide="file-code-2"></i></div>
+              <h3 class="skill-name">HTML & CSS</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 95%;"></div></div>
+              <span class="skill-percent">95%</span>
+            </div>
+            <div class="skill-card" data-category="lang" data-project-ref="web-dev">
+              <div class="skill-icon"><i data-lucide="binary"></i></div>
+              <h3 class="skill-name">Javascript</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-card" data-category="lang" data-project-ref="spark-women">
+              <div class="skill-icon"><i data-lucide="database"></i></div>
+              <h3 class="skill-name">SQL</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-card" data-category="lang">
+              <div class="skill-icon">C / C++</div>
+              <h3 class="skill-name">C / C++</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 75%;"></div></div>
+              <span class="skill-percent">75%</span>
+            </div>
+
+            <!-- Tools & Technologies -->
+            <div class="skill-card" data-category="tools" data-project-ref="spark-women, kisan-mitra">
+              <div class="skill-icon"><i data-lucide="smartphone"></i></div>
+              <h3 class="skill-name">Android Studio</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 88%;"></div></div>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="skill-card" data-category="tools" data-project-ref="face-rec">
+              <div class="skill-icon"><i data-lucide="book-open"></i></div>
+              <h3 class="skill-name">Jupyter Notebook</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-card" data-category="tools" data-project-ref="edge-iov">
+              <div class="skill-icon"><i data-lucide="activity"></i></div>
+              <h3 class="skill-name">MATLAB</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 70%;"></div></div>
+              <span class="skill-percent">70%</span>
+            </div>
+            <div class="skill-card" data-category="tools" data-project-ref="web-dev">
+              <div class="skill-icon"><i data-lucide="git-branch"></i></div>
+              <h3 class="skill-name">CI/CD & Git</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 75%;"></div></div>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+              <div class="skill-icon"><i data-lucide="test-tube"></i></div>
+              <h3 class="skill-name">JUnit & Selenium</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 75%;"></div></div>
+              <span class="skill-percent">75%</span>
+            </div>
+
+            <!-- Concepts / Specializations -->
+            <div class="skill-card" data-category="concepts" data-project-ref="face-rec, kisan-mitra">
+              <div class="skill-icon"><i data-lucide="brain-circuit"></i></div>
+              <h3 class="skill-name">Machine Learning</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-card" data-category="concepts" data-project-ref="kisan-mitra">
+              <div class="skill-icon"><i data-lucide="cpu"></i></div>
+              <h3 class="skill-name">IoT Engineering</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-card" data-category="concepts" data-project-ref="edge-iov">
+              <div class="skill-icon"><i data-lucide="network"></i></div>
+              <h3 class="skill-name">Distributed Edge</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-card" data-category="concepts" data-project-ref="web-dev">
+              <div class="skill-icon"><i data-lucide="globe"></i></div>
+              <h3 class="skill-name">Web Optimization</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+              <span class="skill-percent">90%</span>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="skill-card" data-category="soft">
+              <div class="skill-icon"><i data-lucide="messages-square"></i></div>
+              <h3 class="skill-name">Communication</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-card" data-category="soft">
+              <div class="skill-icon"><i data-lucide="users"></i></div>
+              <h3 class="skill-name">Teamwork & Agile</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-card" data-category="soft">
+              <div class="skill-icon"><i data-lucide="lightbulb"></i></div>
+              <h3 class="skill-name">Problem Solving</h3>
+              <div class="skill-bar"><div class="skill-progress" style="width: 95%;"></div></div>
+              <span class="skill-percent">95%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tagline">Academic Milestones</span>
+          <h2 class="section-title">Education</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="education-timeline">
+          <!-- VIT -->
+          <div class="edu-item glass-card">
+            <div class="edu-dot"></div>
+            <div class="edu-header">
+              <div class="edu-title-group">
+                <h3 class="edu-degree">M.Tech Integrated (Software Engineering)</h3>
+                <span class="edu-institution">Vellore Institute of Technology (VIT)</span>
+              </div>
+              <span class="edu-date">2021 - 2026</span>
+            </div>
+            <p class="edu-desc">
+              Integrated graduate curriculum combining Computer Science foundations with software engineering methodologies. Achieved a CGPA of <strong>8.37 / 10.0</strong>. Special interest in distributed computing, edge networking architectures, and machine learning systems.
+            </p>
+          </div>
+
+          <!-- Narayana College -->
+          <div class="edu-item glass-card">
+            <div class="edu-dot"></div>
+            <div class="edu-header">
+              <div class="edu-title-group">
+                <h3 class="edu-degree">MPC Board (Higher Secondary)</h3>
+                <span class="edu-institution">Narayana Jr College</span>
+              </div>
+              <span class="edu-date">2019 - 2021</span>
+            </div>
+            <p class="edu-desc">
+              Focus in Mathematics, Physics, and Chemistry. Completed board examination with a verified score of <strong>95.3%</strong>.
+            </p>
+          </div>
+
+          <!-- AP Model High School -->
+          <div class="edu-item glass-card">
+            <div class="edu-dot"></div>
+            <div class="edu-header">
+              <div class="edu-title-group">
+                <h3 class="edu-degree">Secondary High School</h3>
+                <span class="edu-institution">AP Model High School</span>
+              </div>
+              <span class="edu-date">2018 - 2019</span>
+            </div>
+            <p class="edu-desc">
+              Completed secondary matriculation with an academic CGPA of <strong>9.0 / 10.0</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tagline">Get In Touch</span>
+          <h2 class="section-title">Let's Build Something Great</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-panel glass-card">
+            <h3>Let's talk about machine learning, app development, or collaborations!</h3>
+            <p>
+              I am open to software engineering internships, machine learning research projects, or Full-stack developer opportunities. Send a message, and I'll respond within 24 hours.
+            </p>
+            
+            <div class="contact-details-list">
+              <a href="mailto:harshithareddyrachapalli58@gmail.com" class="contact-detail-item">
+                <div class="icon-box"><i data-lucide="mail"></i></div>
+                <div>
+                  <strong>Email Me</strong>
+                  <span>harshithareddyrachapalli58@gmail.com</span>
+                </div>
+              </a>
+              <a href="tel:+917569523275" class="contact-detail-item">
+                <div class="icon-box"><i data-lucide="phone"></i></div>
+                <div>
+                  <strong>Call Me</strong>
+                  <span>+91 7569523275</span>
+                </div>
+              </a>
+              <div class="contact-detail-item">
+                <div class="icon-box"><i data-lucide="map-pin"></i></div>
+                <div>
+                  <strong>Location</strong>
+                  <span>Chittoor, Andhra Pradesh, India</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="contact-socials-group">
+              <span>Find me on:</span>
+              <div class="social-icons">
+                <a href="https://github.com/Harshitharachapalli" target="_blank" rel="noopener noreferrer" title="GitHub"><i data-lucide="github"></i></a>
+                <a href="https://linkedin.com/in/rachapalli-harshitha-reddy" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i data-lucide="linkedin"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-panel glass-card">
+            <form id="portfolio-contact-form" autocomplete="off">
+              <div class="form-row">
+                <div class="input-group">
+                  <input type="text" id="form-name" required placeholder=" ">
+                  <label for="form-name">Full Name</label>
+                  <span class="input-line"></span>
+                </div>
+                <div class="input-group">
+                  <input type="email" id="form-email" required placeholder=" ">
+                  <label for="form-email">Email Address</label>
+                  <span class="input-line"></span>
+                </div>
+              </div>
+              <div class="input-group">
+                <input type="text" id="form-subject" required placeholder=" ">
+                <label for="form-subject">Subject</label>
+                <span class="input-line"></span>
+              </div>
+              <div class="input-group">
+                <textarea id="form-message" required placeholder=" " rows="5"></textarea>
+                <label for="form-message">Your Message</label>
+                <span class="input-line"></span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                <span>Send Encryption-Key Message</span>
+                <i data-lucide="send"></i>
+              </button>
+            </form>
+            <div class="form-feedback" id="form-feedback-msg" style="display: none;">
+              <i data-lucide="check-circle" class="feedback-icon"></i>
+              <div>
+                <h4>Transmission Successful</h4>
+                <p>Your message has been processed. I'll get back to you shortly!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Harshitha Reddy Rachapalli. All Rights Reserved.</p>
+      <div class="footer-links">
+        <a href="#hero">Back to Top</a>
+        <span>·</span>
+        <a href="https://github.com/Harshitharachapalli" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core Javascript File -->
+  <script src="script.js"></script>
+</body>
+</html>
